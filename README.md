@@ -1,81 +1,81 @@
-# Hi, I'm Pallavi Karna 👋
+<h1 align="center">Hi 👋, I'm Pallavi Karna</h1>
 
-## About Me
-
-🎓 B.Tech in Artificial Intelligence & Data Science (2023–2027) at Vasireddy Venkatadri Institute of Technology.
-
-💻 I am interested in Software Development, Data Analytics, and Artificial Intelligence.
-
-🌱 Currently focusing on:
-- Data Structures & Algorithms
-- Java
-- Python
-- SQL
-- Problem Solving
+<h3 align="center">
+B.Tech AI & Data Science Student | Java Developer | Data Analytics Enthusiast
+</h3>
 
 ---
 
-## Technical Skills
+## 👩‍💻 About Me
+
+🎓 B.Tech in Artificial Intelligence & Data Science (2023–2027)
+
+💡 Passionate about building practical software projects and solving problems.
+
+🌱 Currently learning:
+- Data Structures & Algorithms
+- Java
+- SQL
+- Data Analytics
+
+🎯 Looking for internship opportunities to grow as a Software Developer.
+
+---
+
+## 🛠 Tech Stack
 
 ### Languages
-- Java
+`Java` `Python` `SQL` `JavaScript` `HTML` `CSS`
+
+### Tools
+`Git` `GitHub` `VS Code` `Streamlit`
+
+### Database
+`MySQL`
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 AI Job Recommendation System
 - Python
-- SQL
-- JavaScript
+- Streamlit
+- Pandas
+- Machine Learning
+
+✔ Suggests suitable job roles based on user skills.
+
+---
+
+### 📚 Smart Study Planner
+
 - HTML
 - CSS
+- JavaScript
 
-### Technologies & Tools
-- Git
-- GitHub
-- Streamlit
-- VS Code
-
-### Databases
-- MySQL
+✔ Task management
+✔ Deadline reminders
+✔ Priority tracking
 
 ---
 
-## Certifications
+## 📜 Certifications
 
-- Google Cloud Skills Boost
-- AWS Forage – Solutions Architecture Job Simulation
-- Cisco Networking Academy – Introduction to Modern AI
-- HP LIFE – Data Science & Analytics
-- NPTEL Certifications
+✔ Google Cloud Skills Boost
 
----
+✔ AWS Forage
 
-## Featured Projects
+✔ Cisco Networking Academy
 
-### AI Job Recommendation System
-**Tech Stack:** Python, Streamlit, Pandas
+✔ HP LIFE
 
-- Suggests suitable job roles based on user skills.
-- Built using Machine Learning concepts and an interactive Streamlit interface.
-
-### Smart Study Planner
-**Tech Stack:** HTML, CSS, JavaScript
-
-- Web application for managing study tasks.
-- Supports task priorities, deadlines, reminders, and progress tracking.
+✔ NPTEL
 
 ---
 
-## Currently Learning
+## 📫 Connect
 
-- Data Structures & Algorithms
-- Java Development
-- SQL
-- Git & GitHub
+💼 LinkedIn
+https://www.linkedin.com/in/pallavi-karna/
 
----
-
-## Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/pallavi-karna/
-- GitHub: https://github.com/pallavi-karna
-
----
-
-⭐ Thank you for visiting my GitHub profile!
+⭐ Thanks for visiting my profile!
