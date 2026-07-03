@@ -1,45 +1,81 @@
-# Hi there 👋 I'm Pallavi
+# Hi, I'm Pallavi Karna 👋
 
-## 💫 About Me
+## About Me
 
-* 🌱 Learning Full Stack Development
-* 💻 Interested in Web Development and AI Projects
-* 🚀 Building projects using Python, JavaScript, and Streamlit
-* 📚 Exploring new technologies every day
+🎓 B.Tech in Artificial Intelligence & Data Science (2023–2027) at Vasireddy Venkatadri Institute of Technology.
+
+💻 I am interested in Software Development, Data Analytics, and Artificial Intelligence.
+
+🌱 Currently focusing on:
+- Data Structures & Algorithms
+- Java
+- Python
+- SQL
+- Problem Solving
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Skills
 
 ### Languages
+- Java
+- Python
+- SQL
+- JavaScript
+- HTML
+- CSS
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+### Technologies & Tools
+- Git
+- GitHub
+- Streamlit
+- VS Code
 
-### Tools & Frameworks
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-![Pallavi's GitHub stats](https://github-readme-stats.vercel.app/api?username=pallavi-karna&show_icons=true&theme=radical&cache_seconds=1800)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pallavi-karna&layout=compact&theme=radical&cache_seconds=1800)
+### Databases
+- MySQL
 
 ---
 
-## 🔥 GitHub Streak
+## Certifications
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pallavi-karna\&theme=tokyonight)
+- Google Cloud Skills Boost
+- AWS Forage – Solutions Architecture Job Simulation
+- Cisco Networking Academy – Introduction to Modern AI
+- HP LIFE – Data Science & Analytics
+- NPTEL Certifications
 
 ---
 
-## 🌐 Connect With Me
+## Featured Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)](https://linkedin.com)
+### AI Job Recommendation System
+**Tech Stack:** Python, Streamlit, Pandas
 
-⭐ Thanks for visiting my profile!
+- Suggests suitable job roles based on user skills.
+- Built using Machine Learning concepts and an interactive Streamlit interface.
+
+### Smart Study Planner
+**Tech Stack:** HTML, CSS, JavaScript
+
+- Web application for managing study tasks.
+- Supports task priorities, deadlines, reminders, and progress tracking.
+
+---
+
+## Currently Learning
+
+- Data Structures & Algorithms
+- Java Development
+- SQL
+- Git & GitHub
+
+---
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/pallavi-karna/
+- GitHub: https://github.com/pallavi-karna
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
